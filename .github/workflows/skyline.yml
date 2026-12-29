@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - scripts/skyline.mjs
+      - scripts/*.mjs
       - .github/workflows/skyline.yml
 
 permissions:
@@ -23,10 +23,12 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - name: Draw the skyline
+      - name: Draw the skyline and the stats cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/skyline.mjs "$GITHUB_REPOSITORY_OWNER" "$RUNNER_TEMP/skyline"
+        run: |
+          node scripts/skyline.mjs "$GITHUB_REPOSITORY_OWNER" "$RUNNER_TEMP/skyline"
+          node scripts/stats.mjs "$GITHUB_REPOSITORY_OWNER" "$RUNNER_TEMP/skyline"
 
       # The SVGs live alone on an "output" branch, rewritten each time,
       # so the profile's own history stays clean.

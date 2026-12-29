@@ -3,10 +3,10 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=1000&color=76F6B0&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Alexandre+%F0%9F%91%8B;+Developer+%C2%B7+Sysadmin+%C2%B7+SOC+Analyst;CCNA+Certified+%7C+CTF+Player" alt="Typing SVG" />
 <br/>
 
-<a href="https://www.linkedin.com/in/alexandre-uzan-b65923256/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/alexandre-uzan-b65923256/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D&logoColor=white"/></a>
 <a href="https://discord.gg/y49cB4UR"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white"/></a>
 <a href="https://www.root-me.org/ShHawk?lang=fr"><img src="https://img.shields.io/badge/Root--Me-ShHawk-B22222?style=for-the-badge&logo=hackthebox&logoColor=white"/></a>
-<a href="https://pwn.college/hacker/ShHawk"><img src="https://img.shields.io/badge/pwn.college-ShHawk-FF8C00?style=for-the-badge&logo=graduationcap&logoColor=white"/></a>
+<a href="https://pwn.college/hacker/ShHawk"><img src="https://img.shields.io/badge/pwn.college-ShHawk-FF8C00?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBpZD0ibWRpLXNjaG9vbCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBkPSJNMTIsM0wxLDlMMTIsMTVMMjEsMTAuMDlWMTdIMjNWOU01LDEzLjE4VjE3LjE4TDEyLDIxTDE5LDE3LjE4VjEzLjE4TDEyLDE3TDUsMTMuMThaIiAvPjwvc3ZnPg%3D%3D&logoColor=white"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=ShHaWkK&label=Profile+Views&color=76F6B0&style=flat-square"/>
 
@@ -94,7 +94,7 @@ Routing · Switching · Network Security
 
 **pwn.college**
 
-[![pwn.college](https://img.shields.io/badge/ShHawk-pwn.college-orange?style=for-the-badge&logo=graduationcap&logoColor=white)](https://pwn.college/hacker/ShHawk)
+[![pwn.college](https://img.shields.io/badge/ShHawk-pwn.college-orange?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBpZD0ibWRpLXNjaG9vbCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBkPSJNMTIsM0wxLDlMMTIsMTVMMjEsMTAuMDlWMTdIMjNWOU01LDEzLjE4VjE3LjE4TDEyLDIxTDE5LDE3LjE4VjEzLjE4TDEyLDE3TDUsMTMuMThaIiAvPjwvc3ZnPg%3D%3D&logoColor=white)](https://pwn.college/hacker/ShHawk)
 
 Binary Exploitation · ROP  
 Memory Errors · Reverse
@@ -109,8 +109,8 @@ Memory Errors · Reverse
 <br/>
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=ShHaWkK&theme=tokyonight&border_radius=8&hide_border=true" /><br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api?username=ShHaWkK&show_icons=true&theme=tokyonight&rank_icon=github&border_radius=8&hide_border=true&cache_seconds=86400" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShHaWkK&langs_count=8&layout=compact&theme=tokyonight&border_radius=8&hide_border=true&cache_seconds=86400" />
+  <img src="https://raw.githubusercontent.com/ShHaWkK/ShHaWkK/output/stats.svg" alt="GitHub stats"/><br/><br/>
+  <img src="https://raw.githubusercontent.com/ShHaWkK/ShHaWkK/output/languages.svg" alt="Most used languages"/>
 </div>
 </details>
 
