@@ -46,6 +46,19 @@
 
 ---
 
+<h3 align="center">Contribution Skyline</h3>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShHaWkK/ShHaWkK/output/skyline-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/ShHaWkK/ShHaWkK/output/skyline-light.svg" width="100%" alt="My last 12 months of GitHub contributions, as a heat map that rises into a 3D skyline"/>
+  </picture>
+  <br/>
+  <sub>Redrawn every night by <a href="./scripts/skyline.mjs">a script with no dependencies</a> and a GitHub Action.</sub>
+</div>
+
+---
+
 <h3 align="center">Tech Stack</h3>
 
 <div align="center">

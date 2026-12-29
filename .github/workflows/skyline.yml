@@ -1,0 +1,42 @@
+name: Contribution skyline
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # every night, 03:17 UTC
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/skyline.mjs
+      - .github/workflows/skyline.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: skyline
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Draw the skyline
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/skyline.mjs "$GITHUB_REPOSITORY_OWNER" "$RUNNER_TEMP/skyline"
+
+      # The SVGs live alone on an "output" branch, rewritten each time,
+      # so the profile's own history stays clean.
+      - name: Publish to the output branch
+        run: |
+          git config user.name "ShHaWkK"
+          git config user.email "51519814+ShHaWkK@users.noreply.github.com"
+          git checkout --orphan output
+          git rm -rfq .
+          cp "$RUNNER_TEMP"/skyline/*.svg .
+          git add -- *.svg
+          git commit -qm "Update skyline"
+          git push -f origin output
