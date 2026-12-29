@@ -58,7 +58,7 @@ const card = (h, title, body) =>
 
 // ---------- stats ----------
 const rows = [
-  ["Commits (last year)", user.contributionsCollection.totalCommitContributions],
+  ["Public commits (1 year)", user.contributionsCollection.totalCommitContributions],
   ["Public repositories", user.repositories.totalCount],
   ["Stars earned", repos.reduce((s, r) => s + r.stargazerCount, 0)],
   ["Pull requests", user.pullRequests.totalCount],
