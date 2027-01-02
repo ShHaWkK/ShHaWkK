@@ -18,7 +18,7 @@ const HOLD_2D = 2.5 // seconds
 const MORPH = 1.6
 const HOLD_3D = 9
 const THEMES = {
-  dark: { fg: "#e6edf3", muted: "#8b949e", empty: "#1c232c", levels: ["#0f3d2a", "#1b7a50", "#37bd7d", "#76f6b0"], accent: "#76f6b0" },
+  dark: { fg: "#e8eaf0", muted: "#8b91a0", empty: "#1b1f29", levels: ["#1d4029", "#2f7d46", "#52c26c", "#a5f3ab"], accent: "#7ee787" },
   light: { fg: "#1f2328", muted: "#59636e", empty: "#e6eaef", levels: ["#a9ebc8", "#58cf95", "#1f9d63", "#0b5c38"], accent: "#0f7a4a" },
 }
 

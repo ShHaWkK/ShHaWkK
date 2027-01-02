@@ -8,7 +8,7 @@ import { mkdirSync, writeFileSync } from "node:fs"
 import { join } from "node:path"
 
 const W = 495
-const C = { bg: "#1a1b27", title: "#70a5fd", text: "#38bdae", value: "#c0caf5", fallback: "#8b949e" } // tokyonight
+const C = { bg: "#11131a", line: "#2e3340", title: "#7ee787", text: "#8b91a0", value: "#e8eaf0", fallback: "#8b949e" }
 const MAX_LANGS = 8
 
 const [login, outDir = "dist"] = process.argv.slice(2)
@@ -52,13 +52,13 @@ do {
 const num = (n) => new Intl.NumberFormat("en-US").format(n)
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c])
 const card = (h, title, body) =>
-  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${h}" width="${W}" height="${h}" role="img" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif">` +
-  `<title>${title}</title><rect width="${W}" height="${h}" rx="8" fill="${C.bg}"/>` +
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${h}" width="${W}" height="${h}" role="img" font-family="ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace">` +
+  `<title>${title}</title><rect x=".5" y=".5" width="${W - 1}" height="${h - 1}" rx="7" fill="${C.bg}" stroke="${C.line}"/>` +
   `<text x="25" y="36" font-size="18" font-weight="600" fill="${C.title}">${title}</text>${body}</svg>\n`
 
 // ---------- stats ----------
 const rows = [
-  ["Public commits (1 year)", user.contributionsCollection.totalCommitContributions],
+  ["Public commits (1y)", user.contributionsCollection.totalCommitContributions],
   ["Public repositories", user.repositories.totalCount],
   ["Stars earned", repos.reduce((s, r) => s + r.stargazerCount, 0)],
   ["Pull requests", user.pullRequests.totalCount],
@@ -68,8 +68,8 @@ const rows = [
 const stats = rows
   .map(([label, value], i) => {
     const x = i % 2 ? 260 : 25
-    const y = 70 + Math.floor(i / 2) * 30
-    return `<text x="${x}" y="${y}" font-size="14" fill="${C.text}">${label}</text><text x="${x + 210}" y="${y}" font-size="14" font-weight="700" text-anchor="end" fill="${C.value}">${num(value)}</text>`
+    const y = 78 + Math.floor(i / 2) * 40
+    return `<text x="${x}" y="${y}" font-size="13" fill="${C.text}">${label}</text><text x="${x + 210}" y="${y}" font-size="13" font-weight="700" text-anchor="end" fill="${C.value}">${num(value)}</text>`
   })
   .join("")
 
@@ -96,7 +96,9 @@ langs.forEach((l, i) => {
   legend += `<circle cx="${lx + 5}" cy="${ly - 5}" r="5" fill="${l.color}"/><text x="${lx + 18}" y="${ly}" font-size="13" fill="${C.value}">${esc(l.name)} <tspan fill="${C.text}">${((l.size / sum) * 100).toFixed(1)}%</tspan></text>`
 })
 
+// both cards share one height so they line up side by side
+const height = 92 + Math.ceil(langs.length / 2) * 25 - 5
 mkdirSync(outDir, { recursive: true })
-writeFileSync(join(outDir, "stats.svg"), card(155, esc(login) + "'s GitHub Stats", stats))
-writeFileSync(join(outDir, "languages.svg"), card(92 + Math.ceil(langs.length / 2) * 25 - 5, "Most Used Languages", bar + "</g>" + legend))
+writeFileSync(join(outDir, "stats.svg"), card(height, "$ gh stats", stats))
+writeFileSync(join(outDir, "languages.svg"), card(height, "$ gh languages", bar + "</g>" + legend))
 console.log(rows, langs)
